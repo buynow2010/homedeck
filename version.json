@@ -1,13 +1,13 @@
 {
-  "version": "1.4.2",
-  "notes": "HomeDeck v1.4.2：修复 iPhone/iPad 局域网一键复制机器码、修复激活落盘签名复核、修复主屏 wake 管道句柄泄漏。",
+  "version": "1.4.3",
+  "notes": "HomeDeck v1.4.3：真机与后台顶栏天气/传感器/板块 1:1 统一、触摸灵敏度大幅优化、自定义页官方 MDI 图标与真比例组件选择器、18 房间弹窗 3 页翻页。",
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://ghfast.top/https://github.com/buynow2010/homedeck/releases/download/v1.4.2/homedeck-1.4.2.tar.gz",
-    "sha256": "9da7971db9130ae3cc922438bcfe03beaf4176c50d8de29e78449c8ad0737fb2",
-    "size": 5601571
+    "url": "https://ghfast.top/https://github.com/buynow2010/homedeck/releases/download/v1.4.3/homedeck-1.4.3.tar.gz",
+    "sha256": "93661a50f2069cafdf007e85a9c07438a61b6e1dab2d96f85f2d416e5e55f431",
+    "size": 5660071
   }
 }
