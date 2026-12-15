@@ -1,13 +1,13 @@
 {
-  "version": "1.4.1",
-  "notes": "HomeDeck v1.4.1 商业正式版：1:1 仿真屏装修台、首页 3 套精品模板、暗夜时钟与夜间护眼、实体键短按/长按与 HA 深度对接、离线签名安全加固。",
+  "version": "1.4.2",
+  "notes": "HomeDeck v1.4.2：修复 iPhone/iPad 局域网一键复制机器码、修复激活落盘签名复核、修复主屏 wake 管道句柄泄漏。",
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.1/homedeck-1.4.1.tar.gz",
-    "sha256": "c80d93431554b8cc5b92c40f2457e949a2f53632c5ec6ab29bb24098c26d11d3",
-    "size": 5598201
+    "url": "https://ghfast.top/https://github.com/buynow2010/homedeck/releases/download/v1.4.2/homedeck-1.4.2.tar.gz",
+    "sha256": "9da7971db9130ae3cc922438bcfe03beaf4176c50d8de29e78449c8ad0737fb2",
+    "size": 5601571
   }
 }

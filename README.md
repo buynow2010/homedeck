@@ -4,9 +4,9 @@
 
 ## 当前正式版本
 
-- **版本号**：`v1.4.1`
-- **升级包**：[`homedeck-1.4.1.tar.gz`](https://github.com/buynow2010/homedeck/releases/download/v1.4.1/homedeck-1.4.1.tar.gz)（5.34 MB）
-- **SHA-256**：`c80d93431554b8cc5b92c40f2457e949a2f53632c5ec6ab29bb24098c26d11d3`
+- **版本号**：`v1.4.2`
+- **升级包**：[`homedeck-1.4.2.tar.gz`](https://github.com/buynow2010/homedeck/releases/download/v1.4.2/homedeck-1.4.2.tar.gz)（5.34 MB）
+- **SHA-256**：`9da7971db9130ae3cc922438bcfe03beaf4176c50d8de29e78449c8ad0737fb2`
 - **校验机制**：Ed25519 数字签名 + 全量文件 SHA-256 校验
 
 ## 在线升级（OTA）
