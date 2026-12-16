@@ -21,7 +21,7 @@
 
 - **版本号**：`v1.4.3`
 - **升级包**：[`homedeck-1.4.3.tar.gz`](https://github.com/buynow2010/homedeck/releases/download/v1.4.3/homedeck-1.4.3.tar.gz)（5.40 MB）
-- **SHA-256**：`9da7971db9130ae3cc922438bcfe03beaf4176c50d8de29e78449c8ad0737fb2`
+- **SHA-256**：`93661a50f2069cafdf007e85a9c07438a61b6e1dab2d96f85f2d416e5e55f431`
 - **已刷机用户升级**：进入设备 Web 后台 → **「系统更新」** → **「检查更新」** → 一键升级（WiFi、密码、激活与 HA 装修全保留）。
 
 ## 三、常见问题
