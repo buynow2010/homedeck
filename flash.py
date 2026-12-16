@@ -235,16 +235,16 @@ PAYLOAD_SHA256 = "108fc4265851b6dc08371e77f1c8dc5a368adfa9d982f72135686cc3c38cb0
 # 整体覆盖（逗号分隔的基地址，每项后可带或不带 /）。
 PAYLOAD_SOURCES = [
     ("jsDelivr",
-     "https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/"),
+     "https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/dist/"),
     ("ghfast",
      "https://ghfast.top/https://raw.githubusercontent.com/"
-     "buynow2010/homedeck/main/"),
+     "buynow2010/homedeck/main/dist/"),
     ("raw.githubusercontent",
      "https://raw.githubusercontent.com/buynow2010/homedeck"
-     "/main/"),
+     "/main/dist/"),
     ("gh-proxy",
      "https://gh-proxy.com/https://raw.githubusercontent.com/"
-     "buynow2010/homedeck/main/"),
+     "buynow2010/homedeck/main/dist/"),
 ]
 
 # 远端落位（HomeDeck 自家布局；原厂系统不用 /data/nxhome，推文件到
