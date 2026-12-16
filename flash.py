@@ -222,13 +222,13 @@ DEFAULT_TELNET_PASSWORD = '123456'    # __HD_INJECT_DEFAULT_PASSWORD__
 # sha、解码再验 tar.gz sha，两验都过才解包，任一环不对 STEP 0
 # 停、设备零接触。
 PAYLOAD_PARTS = [
-    ("payload-1.txt", "81224fdc57d4f61d8cf9fcbe235b1a6c58fa0b7a9770537cbfa84cc89590a036"),
-    ("payload-2.txt", "67bd3d214aa46455e11d5369eb1f39db5809b226ad9940e0dcc494bd6bfd7676"),
-    ("payload-3.txt", "d66dfc665882b95a6f57ab08c25df25940afb8b978aa65d03513aae99f87a02c"),
-    ("payload-4.txt", "b71416b01192c16c477d0f95308affdd701148f4e4b6805705a32b3cfb55397a"),
+    ("payload-1.txt", "55debc4ba80d9d77c49ef9eee14fa2fd66370fe88a47e14cae715f7439a3fbd7"),
+    ("payload-2.txt", "7090ac1ab114dc8bc281ac693739e21358f186069d08d8faa94d7dbe0ee1e2d7"),
+    ("payload-3.txt", "245346fba806f8cef3441146b40db641130c1d1c9d18e24ac0a401e4508b74b2"),
+    ("payload-4.txt", "407563ac36c63f7a382ea142d7ae82617a92d407124baaadbb97ede8c64010f1"),
 ]
-PAYLOAD_B85_SHA256 = "d4966655694c814f7e1ed84a980a1768a9c94299c09d7dc1563b71f7fe9ea9d0"         # __HD_INJECT_PAYLOAD_B85_SHA256__
-PAYLOAD_SHA256 = "d5000f20ded89f96b065f58266b4eeb3a4011be4911e122dafec50433c01d941"             # __HD_INJECT_PAYLOAD_SHA256__
+PAYLOAD_B85_SHA256 = "eae73b56103f9c3c1e525d2674d145de57b7acfdd4020890b7281c4c0a0588dc"         # __HD_INJECT_PAYLOAD_B85_SHA256__
+PAYLOAD_SHA256 = "108fc4265851b6dc08371e77f1c8dc5a368adfa9d982f72135686cc3c38cb053"             # __HD_INJECT_PAYLOAD_SHA256__
 
 # 分片下载源（发布仓根目录文件的直链），按序尝试，与后台更新的
 # 多镜像同风格；常量可替换。测试可用环境变量 HOMEDECK_PAYLOAD_BASES
