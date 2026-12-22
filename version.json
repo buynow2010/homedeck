@@ -1,13 +1,13 @@
 {
-  "version": "1.4.5",
-  "notes": "HomeDeck v1.4.5：后台完成新手初始化后自动隐藏「新手上手」菜单项并优化路由体验；修复在线 OTA 清单镜像地址防重复代理，提升检查更新与下载成功率。",
+  "version": "1.4.6",
+  "notes": "HomeDeck v1.4.6：修复在线检查更新与 OTA 的 HTTPS 连接（内置 mbedTLS 3.6.4 + CA 根证书）；升级新手向导体验（修复激活后误跳页面，默认建议 http://homeassistant.local:8123 并新增 UDP 5353 mDNS .local 解析兜底，连接 HA 后自动收起表单）；拆出独立「显示与待机」菜单并彻底移除极简暗夜时钟待机；仿真机身实时同步右侧 4 键蓝灯与底部 RGB 氛围灯带，空名称/未配置板块 1:1 对齐真机。",
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.5/homedeck-1.4.5.tar.gz",
-    "sha256": "7d548124ea83288f0cd1f78fa0e5c56039ae264dac859fd2b4e081de3095d00d",
-    "size": 5935272
+    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.6/homedeck-1.4.6.tar.gz",
+    "sha256": "fc92959240e1a900da1aeb8d82243ad65ddb62f7c252ebe0a90ce8f72ffe9547",
+    "size": 6204457
   }
 }
