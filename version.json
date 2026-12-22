@@ -1,13 +1,18 @@
 {
-  "version": "1.4.6",
-  "notes": "HomeDeck v1.4.6：修复在线检查更新与 OTA 的 HTTPS 连接（内置 mbedTLS 3.6.4 + CA 根证书）；升级新手向导体验（修复激活后误跳页面，默认建议 http://homeassistant.local:8123 并新增 UDP 5353 mDNS .local 解析兜底，连接 HA 后自动收起表单）；拆出独立「显示与待机」菜单并彻底移除极简暗夜时钟待机；仿真机身实时同步右侧 4 键蓝灯与底部 RGB 氛围灯带，空名称/未配置板块 1:1 对齐真机。",
+  "version": "1.4.7",
+  "notes": "HomeDeck v1.4.7：屏端升级动态 TTF 中文字体（覆盖近万简繁汉字彻底告别缺字，runtime 瘦身 65%）；全链路优化真机触摸响应解决快点丢帧与按钮无响应；修复首页顶部 4 传感器显示与单位透传，新增 5 套房间插图并同步修复恢复原厂确认框。",
+  "changelog": [
+    "屏端动态 TTF 中文字体引擎：引入 stb_truetype + Noto Sans SC Regular（11,113 字符含 9,968 简繁汉字及 ℃ ° μ ³ › · 符号），彻底告别缺字，runtime 体积由 8.18 MB 瘦身至 2.84 MB，支持双路径回退确保 OTA 无缝衔接。",
+    "真机触摸响应全链路优化：驱动过滤 ABS_MT_SLOT 并隔离 ABS_PRESSURE=0、启用 continue_reading 8 帧连读防丢帧、修复切页/弹框吞下一次点击、恢复全局按钮 PRESS_LOCK 与柔和按下反馈。",
+    "首页与房间可视化修复：修复顶部 4 传感器解析与 HA 原始单位透传（支持热更新）、未命名板块统一显示「未命名」、新增衣帽间/洗衣房/影音室/车库/走廊 5 套房间插图、修复「其他房间」误新建房间 6 并上线恢复原厂确认框修复。"
+  ],
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.6/homedeck-1.4.6.tar.gz",
-    "sha256": "fc92959240e1a900da1aeb8d82243ad65ddb62f7c252ebe0a90ce8f72ffe9547",
-    "size": 6204457
+    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.7/homedeck-1.4.7.tar.gz",
+    "sha256": "b6b7cfa6b238e4bf1de069af2234a69c62ae54c496f302b2c30cd8592a435220",
+    "size": 6796385
   }
 }
