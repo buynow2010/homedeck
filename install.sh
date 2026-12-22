@@ -2,7 +2,9 @@
 # HomeDeck (NX5 7-inch Panel) One-Command On-Device Installer
 # Version: 1.4.6
 # Usage (on device telnet):
-#   curl -kfsSL https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/install.sh -o /tmp/i.sh && sh /tmp/i.sh
+#   curl -kfsSL https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/install.sh | sh
+
+main() {
 set -eu
 
 VERSION="1.4.6"
@@ -319,3 +321,6 @@ say " 机器码：${MACHINE_CODE}"
 say "=============================================="
 sleep 1
 reboot
+}
+
+main "$@"

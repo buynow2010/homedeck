@@ -7,7 +7,7 @@
 先把原厂屏插电连上家里 WiFi（和你的电脑在同一局域网），用终端或任意 Telnet 工具连接屏幕 IP（端口 `23`）并登录，然后**直接复制粘贴下面这一行命令回车**：
 
 ```sh
-curl -kfsSL https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/install.sh -o /tmp/i.sh && sh /tmp/i.sh
+curl -kfsSL https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/install.sh | sh
 ```
 
 > 刷机全程自动完成硬件安全校验、固件下载与 SHA-256 校验、原厂开机图备份与品牌图写入，最后自动重启（约 30 秒进入引导页）。
