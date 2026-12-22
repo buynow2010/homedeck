@@ -1,13 +1,13 @@
 {
-  "version": "1.4.3",
-  "notes": "HomeDeck v1.4.3：真机与后台顶栏天气/传感器/板块 1:1 统一、触摸灵敏度大幅优化、自定义页官方 MDI 图标与真比例组件选择器、18 房间弹窗 3 页翻页。",
+  "version": "1.4.4",
+  "notes": "HomeDeck v1.4.4：自定义页灯光卡片与后台/真机三端样式统一、新增 780×420 灯光长按控制弹窗与 20 款实心灯具图标、支持 RGB 16M 全彩氛围灯带呼吸与按键提示音设置。",
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://ghfast.top/https://github.com/buynow2010/homedeck/releases/download/v1.4.3/homedeck-1.4.3.tar.gz",
-    "sha256": "93661a50f2069cafdf007e85a9c07438a61b6e1dab2d96f85f2d416e5e55f431",
-    "size": 5660071
+    "url": "https://ghfast.top/https://github.com/buynow2010/homedeck/releases/download/v1.4.4/homedeck-1.4.4.tar.gz",
+    "sha256": "e173d665de5604f02b0a43f2cbacc7c860cb838b75d2a66075b539492fb2fda7",
+    "size": 5932201
   }
 }
