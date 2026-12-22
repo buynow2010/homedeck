@@ -1,18 +1,17 @@
 {
-  "version": "1.4.7",
-  "notes": "HomeDeck v1.4.7：屏端升级动态 TTF 中文字体（覆盖近万简繁汉字彻底告别缺字，runtime 瘦身 65%）；全链路优化真机触摸响应解决快点丢帧与按钮无响应；修复首页顶部 4 传感器显示与单位透传，新增 5 套房间插图并同步修复恢复原厂确认框。",
+  "version": "1.4.8",
+  "notes": "HomeDeck v1.4.8：彻底修复在线检查更新与 OTA 下载 HTTPS 失败（补齐 SHA-384 根证书、修复读超时死循环、扩容 302 长 URL 缓冲并优选国内源）；完整包含 v1.4.7 动态 TTF 中文字体（告别缺字、runtime 瘦身 65%）、真机触摸全链路优化、首页传感器与 5 套新房间插图。",
   "changelog": [
-    "屏端动态 TTF 中文字体引擎：引入 stb_truetype + Noto Sans SC Regular（11,113 字符含 9,968 简繁汉字及 ℃ ° μ ³ › · 符号），彻底告别缺字，runtime 体积由 8.18 MB 瘦身至 2.84 MB，支持双路径回退确保 OTA 无缝衔接。",
-    "真机触摸响应全链路优化：驱动过滤 ABS_MT_SLOT 并隔离 ABS_PRESSURE=0、启用 continue_reading 8 帧连读防丢帧、修复切页/弹框吞下一次点击、恢复全局按钮 PRESS_LOCK 与柔和按下反馈。",
-    "首页与房间可视化修复：修复顶部 4 传感器解析与 HA 原始单位透传（支持热更新）、未命名板块统一显示「未命名」、新增衣帽间/洗衣房/影音室/车库/走廊 5 套房间插图、修复「其他房间」误新建房间 6 并上线恢复原厂确认框修复。"
+    "彻底修复在线检查更新与在线下载（HTTPS）失败：补齐 nx_mbedtls_config.h 中缺失的 MBEDTLS_SHA384_C（148/148 Mozilla 根证书 0 跳过），修复证书加载判定（carc < 0）与阻塞读超时返回 WANT_READ 死循环，分级超时并扩容 URL/Location 缓冲至 2048/2560/3072 防 GitHub 302 长签名 URL 截断，国内源调整为 cdn.jsdelivr.net 与 gh-proxy.com 优先（避开已失效的 ghfast.top）。",
+    "包含 v1.4.7 全部大版本特性：动态 TTF 中文字体引擎（覆盖 9,968 简繁汉字告别缺字、runtime 瘦身 65%）、真机触摸响应全链路优化（过滤 ABS_MT_SLOT、8 帧连读防丢帧、修复切页吞点击）、首页顶部 4 传感器与 HA 单位透传、5 套新房间插图与恢复原厂确认框修复。"
   ],
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.7/homedeck-1.4.7.tar.gz",
-    "sha256": "b6b7cfa6b238e4bf1de069af2234a69c62ae54c496f302b2c30cd8592a435220",
-    "size": 6796385
+    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.8/homedeck-1.4.8.tar.gz",
+    "sha256": "a613e461cbd89cceb65b2675aeebaae7c0da4b043802be508e3fddb30504f443",
+    "size": 6796051
   }
 }
