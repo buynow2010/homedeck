@@ -1,17 +1,17 @@
 {
-  "version": "1.4.8",
-  "notes": "HomeDeck v1.4.8：彻底修复在线检查更新与 OTA 下载 HTTPS 失败（补齐 SHA-384 根证书、修复读超时死循环、扩容 302 长 URL 缓冲并优选国内源）；完整包含 v1.4.7 动态 TTF 中文字体（告别缺字、runtime 瘦身 65%）、真机触摸全链路优化、首页传感器与 5 套新房间插图。",
+  "version": "1.4.9",
+  "notes": "HomeDeck v1.4.9：修复后台「本地上传升级包」失败（前端改用表单上传并给出中文错误提示，后端同时兼容表单与裸流、上限 32MB）；完整包含 v1.4.8 在线更新 HTTPS 修复、v1.4.7 动态中文字体与触摸优化。",
   "changelog": [
-    "彻底修复在线检查更新与在线下载（HTTPS）失败：补齐 nx_mbedtls_config.h 中缺失的 MBEDTLS_SHA384_C（148/148 Mozilla 根证书 0 跳过），修复证书加载判定（carc < 0）与阻塞读超时返回 WANT_READ 死循环，分级超时并扩容 URL/Location 缓冲至 2048/2560/3072 防 GitHub 302 长签名 URL 截断，国内源调整为 cdn.jsdelivr.net 与 gh-proxy.com 优先（避开已失效的 ghfast.top）。",
-    "包含 v1.4.7 全部大版本特性：动态 TTF 中文字体引擎（覆盖 9,968 简繁汉字告别缺字、runtime 瘦身 65%）、真机触摸响应全链路优化（过滤 ABS_MT_SLOT、8 帧连读防丢帧、修复切页吞点击）、首页顶部 4 传感器与 HA 单位透传、5 套新房间插图与恢复原厂确认框修复。"
+    "修复后台「本地上传升级包」400 bad_upload：前端 client.js 改用 FormData（字段 firmware）上传，补 bad_upload / payload_too_large 友好中文提示，iPad Safari 文件选择器兼容 .gz/.tgz；后端 handle_v12_update_upload 同时兼容 multipart 与裸流、上限 32 MB，并修复 boundary 误判（仅看 Content-Type 行）、fwrite 写满未检查、表单头缓冲区越界 1 字节。",
+    "包含 v1.4.8 全部内容：在线检查更新与下载 HTTPS 根治（补 MBEDTLS_SHA384_C、读超时防死循环、302 长 URL 缓冲扩容、国内源 cdn.jsdelivr.net 与 gh-proxy.com 优先）；以及 v1.4.7 动态 TTF 中文字体、真机触摸优化、首页传感器与 5 套新房间插图。"
   ],
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.8/homedeck-1.4.8.tar.gz",
-    "sha256": "a613e461cbd89cceb65b2675aeebaae7c0da4b043802be508e3fddb30504f443",
-    "size": 6796051
+    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.9/homedeck-1.4.9.tar.gz",
+    "sha256": "4985a8cdfcda2feae4e4af1765b82007820b094a9c70e4e6b182b5f39d5511d2",
+    "size": 6797661
   }
 }
