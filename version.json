@@ -1,18 +1,18 @@
 {
-  "version": "1.4.10",
-  "notes": "HomeDeck v1.4.10：统一空调与浴霸卡片在真机、后台预览与模板的三端样式，新增可编辑卡片设置与对应网关/后台接口；优化开发测试运维体验；完整包含 v1.4.9 本地上传修复与 v1.4.8 在线更新 HTTPS 修复。",
+  "version": "1.5.0",
+  "notes": "HomeDeck v1.5.0 里程碑版：全量 23 种自定义页面卡片实现三端 1:1 统一与实时状态透传；重构真机网格占用表彻底修复小卡与竖卡混排遮挡；新增系统更新中文状态、进度条与自动重启恢复检测。",
   "changelog": [
-    "空调与浴霸卡片三端统一：统一真机、后台预览与卡片模板样式，新增可编辑卡片设置与对应网关/后台接口及前端同步产物。",
-    "主力测试机专属开发者 Telnet 自动放行：仅针对内部开发测试机自动放行并持久化 .dev_telnet，其余所有正式设备保持 100% 商业加固关闭 Telnet。",
-    "完整包含 v1.4.9 后台本地上传修复、v1.4.8 在线更新 HTTPS 根治与 v1.4.7 动态 TTF 中文字体引擎及触摸全链路优化。"
+    "修复自定义页面小卡与大竖卡混排遮挡 Bug：重构真机 cust_compose_idx()，引入与后台 1:1 一致的网格占用表排布（彻底解决 1×1 小卡被后续 1×2 竖卡遮挡的问题），并将 room_ledger 扩充至 40 槽位。",
+    "全量 23 种自定义页面卡片组件三端 1:1 统一：补齐 10 种新家电接入后台与 22 个 Vue 1:1 真机复刻组件，彻底清零旧通用占位骨架并按 5 大类分组；网关与后台打通 data2.json 全量实时状态透传，放宽辅助实体可选容错、修正净化器列序与单回路电量合计；真机补齐 9 种新家电热重载。",
+    "系统更新体验完善：后台更新页新增中文状态、可视化进度条、1.5s 实时轮询与重启自动恢复检测；在线与本地上传安装成功后延迟 3 秒自动 sync & reboot，重启生效后自动归位空闲状态。"
   ],
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.4.10/homedeck-1.4.10.tar.gz",
-    "sha256": "c1b303ce6a7fcbdd6b4048dbeb1d0ff37b3d7ffcf889bca84277f13f3bf534ec",
-    "size": 6807834
+    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.5.0/homedeck-1.5.0.tar.gz",
+    "sha256": "5c218729b8445ccab9ee1028c704c366b3e1af8d3c3ab2a40abe0931bfa88c1e",
+    "size": 6895245
   }
 }
