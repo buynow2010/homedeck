@@ -17,9 +17,9 @@ curl -kfsSL https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/install.sh | sh
 
 ## 二、当前正式版本（在线 OTA）
 
-- **版本号**：`v1.5.2`
-- **升级包**：[`homedeck-1.5.2.tar.gz`](https://github.com/buynow2010/homedeck/releases/download/v1.5.2/homedeck-1.5.2.tar.gz)（6.70 MB）
-- **SHA-256**：`77c735ba120eec6e1a5c5bb99cbbbbf5b5b7b689c02f3d72d4220e35a6e096cf`
+- **版本号**：`v1.5.3`
+- **升级包**：[`homedeck-1.5.3.tar.gz`](https://github.com/buynow2010/homedeck/releases/download/v1.5.3/homedeck-1.5.3.tar.gz)（6.70 MB）
+- **SHA-256**：`f0a0dd9f2bc2e65d5db362fe76f2b4173203c3394c8f3586323fee18f5c0de61`
 - **已刷机用户升级**：进入设备 Web 后台 → **「系统更新」** → **「检查更新」** → 一键升级（WiFi、密码、激活与 HA 装修全保留）。
 
 ## 三、常见问题
