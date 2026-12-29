@@ -1,19 +1,19 @@
 #!/bin/sh
 # HomeDeck (NX5 7-inch Panel) One-Command On-Device Installer
-# Version: 1.6.4
+# Version: 1.6.5
 # Usage (on device telnet):
 #   curl -kfsSL https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/install.sh | sh
 
 main() {
 set -eu
 
-VERSION="1.6.4"
-PAYLOAD_SHA256="d391e5811818c806460c771125f2ce1349ca5f0b42393ae3be8ffaf0352f7245"
-PAYLOAD_SIZE="7298345"
+VERSION="1.6.5"
+PAYLOAD_SHA256="afc57f83d3c7446af96e1418151b2cb0021c5425404d0df04e49aa2367d6a821"
+PAYLOAD_SIZE="7421537"
 LOGO_MD5="04ba76359dfe6df9f7ffdc1f4eb14e39"
-PART1_SHA="24744371407e36661e0a678976ee127d02a40dfb63078429d270ae1dd30e0bbe"
-PART2_SHA="b205d308bd442d21d2bd8fe5639352d54759ed2b5aa2bff95fd0abd4e4d9a2da"
-PART3_SHA="1f04726b6eb7ffd3a3a994ce7efd46574c1e0fefcb4cf916bad05332a78714fe"
+PART1_SHA="bbdbd695731aa49cfe92a2936be9311b17c17313b58a35897824966a09743427"
+PART2_SHA="e455b1eb4f69ccb59551ce897ce11a2fe49be524157548134084cbeb88ca41b2"
+PART3_SHA="2b4594fb54e2d9ed7ddfe2846868d7645d0cdd7ca8489c560d2a2e6bd6990e7a"
 
 CDN_BASE="https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/dist"
 REL_URL="https://github.com/buynow2010/homedeck/releases/download/v${VERSION}/homedeck-flash-${VERSION}.tar.gz"
@@ -220,6 +220,7 @@ if [ "$MODE" = "reinstall" ]; then
               "$NXHOME/slots/a.new/nx_webcfg" "$NXHOME/slots/a.new/nx_cfgcheck" \
               "$NXHOME/slots/a.new/nx_buttons" "$NXHOME/slots/a.new/nx_update"
     [ -f "$NXHOME/slots/a.new/nx_monitor" ] && chmod 755 "$NXHOME/slots/a.new/nx_monitor"
+    [ -f "$NXHOME/slots/a.new/nx_voice" ] && chmod 755 "$NXHOME/slots/a.new/nx_voice"
     chmod 644 "$NXHOME/slots/a.new/VERSION"
 else
     rm -rf "$NXHOME/slots/a"
@@ -229,6 +230,7 @@ else
               "$NXHOME/slots/a/nx_webcfg" "$NXHOME/slots/a/nx_cfgcheck" \
               "$NXHOME/slots/a/nx_buttons" "$NXHOME/slots/a/nx_update"
     [ -f "$NXHOME/slots/a/nx_monitor" ] && chmod 755 "$NXHOME/slots/a/nx_monitor"
+    [ -f "$NXHOME/slots/a/nx_voice" ] && chmod 755 "$NXHOME/slots/a/nx_voice"
     chmod 644 "$NXHOME/slots/a/VERSION"
 fi
 ok "底座与 v${VERSION} 固件文件写入完成"
