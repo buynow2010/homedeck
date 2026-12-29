@@ -1,19 +1,19 @@
 #!/bin/sh
 # HomeDeck (NX5 7-inch Panel) One-Command On-Device Installer
-# Version: 1.5.4
+# Version: 1.5.5
 # Usage (on device telnet):
 #   curl -kfsSL https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/install.sh | sh
 
 main() {
 set -eu
 
-VERSION="1.5.4"
-PAYLOAD_SHA256="7fabba47b5e19724c333e5a4a1dba27c47d61118b8ae9463e3cb1ad9dfc42947"
-PAYLOAD_SIZE="7047688"
+VERSION="1.5.5"
+PAYLOAD_SHA256="f4ebe252de7541f2e4094542a53dfb3b0f4c6e33cd291bc48aabf6227cdc7a87"
+PAYLOAD_SIZE="7188410"
 LOGO_MD5="04ba76359dfe6df9f7ffdc1f4eb14e39"
-PART1_SHA="aeecd710602ebf61178a7e0215a56e46c67e07aa484a68b4836dbb3b0c5a7f0d"
-PART2_SHA="1b9c662c7544ecd67b0e43bb1157e4452dd809f1e7775e448d54aa06fd68fa7c"
-PART3_SHA="881a353fc3d35ddb0c505254fcfa87d4a183cd71a8eecb57aff9f5217088a4ea"
+PART1_SHA="c812261335f89a9180c55ed85e10c68a3af66158d3fdec8255e5576aef5d5d7c"
+PART2_SHA="b59ea8917deebdc02025da5605ff792300d37d6636603ff2cb02110133fb0bf8"
+PART3_SHA="da9c461867ab678ad60dcecf531ed1bcfe3a9822f072a52bb80bdf2b5137ac01"
 
 CDN_BASE="https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/dist"
 REL_URL="https://github.com/buynow2010/homedeck/releases/download/v${VERSION}/homedeck-flash-${VERSION}.tar.gz"
@@ -219,6 +219,7 @@ if [ "$MODE" = "reinstall" ]; then
     chmod 755 "$NXHOME/slots/a.new/runtime" "$NXHOME/slots/a.new/nx_gateway" \
               "$NXHOME/slots/a.new/nx_webcfg" "$NXHOME/slots/a.new/nx_cfgcheck" \
               "$NXHOME/slots/a.new/nx_buttons" "$NXHOME/slots/a.new/nx_update"
+    [ -f "$NXHOME/slots/a.new/nx_monitor" ] && chmod 755 "$NXHOME/slots/a.new/nx_monitor"
     chmod 644 "$NXHOME/slots/a.new/VERSION"
 else
     rm -rf "$NXHOME/slots/a"
@@ -227,6 +228,7 @@ else
     chmod 755 "$NXHOME/slots/a/runtime" "$NXHOME/slots/a/nx_gateway" \
               "$NXHOME/slots/a/nx_webcfg" "$NXHOME/slots/a/nx_cfgcheck" \
               "$NXHOME/slots/a/nx_buttons" "$NXHOME/slots/a/nx_update"
+    [ -f "$NXHOME/slots/a/nx_monitor" ] && chmod 755 "$NXHOME/slots/a/nx_monitor"
     chmod 644 "$NXHOME/slots/a/VERSION"
 fi
 ok "底座与 v${VERSION} 固件文件写入完成"
