@@ -1,19 +1,19 @@
 #!/bin/sh
 # HomeDeck (NX5 7-inch Panel) One-Command On-Device Installer
-# Version: 1.6.1
+# Version: 1.6.2
 # Usage (on device telnet):
 #   curl -kfsSL https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/install.sh | sh
 
 main() {
 set -eu
 
-VERSION="1.6.1"
-PAYLOAD_SHA256="9e06daf064c9bb8db4ca4b9c8dced21f780d405e5c73d97573d5df96038dbd02"
-PAYLOAD_SIZE="7278396"
+VERSION="1.6.2"
+PAYLOAD_SHA256="746d4c605f6857c90711a795eb6c4cbd93724ea30440a1bfe1827b054de4fb02"
+PAYLOAD_SIZE="7295588"
 LOGO_MD5="04ba76359dfe6df9f7ffdc1f4eb14e39"
-PART1_SHA="5f75e4c39ec8fb7a02e01dfbedc3d3d4ac0099b887e795a6e8e355845ea1b2d2"
-PART2_SHA="a9cb0213a2ec48186baba0dbc1bafddfb60210501b3d3da208c4943abe1243d4"
-PART3_SHA="d89d11f65cc8b7c0b060998f8332e3aa989689ca47821d40f938552b42a28127"
+PART1_SHA="416d6afc983ad101614ae8d6236e59271a5cc852103dc6a1e23e4570f029f7c9"
+PART2_SHA="b64c8fec5928ce421a7451dcfb08fc962c851ccc20df50bb58d97d2e30a9dc84"
+PART3_SHA="e01b8a5499b23712c4f6c0b20aaa1789cb6c1d2f546decf1c58aa9e7cf7b82e6"
 
 CDN_BASE="https://cdn.jsdelivr.net/gh/buynow2010/homedeck@main/dist"
 REL_URL="https://github.com/buynow2010/homedeck/releases/download/v${VERSION}/homedeck-flash-${VERSION}.tar.gz"
