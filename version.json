@@ -1,18 +1,18 @@
 {
-  "version": "1.7.3",
-  "notes": "HomeDeck v1.7.3：新增 nx_voice 单例文件锁并移除主屏重复拉起彻底杜绝双启抢声卡；修复概览页「系统健康体检」误报 Home Assistant 未连；语音后台选择 openWakeWord 时提供完整 4 步安装与换唤醒词使用指南。",
+  "version": "1.8.0",
+  "notes": "HomeDeck v1.8.0：内置本机离线语音唤醒引擎（microWakeWord v2，自带 Okay Nabu / Hey Jarvis / Alexa / Hey Mycroft 4 个官方模型），开箱即用无需在 HA 安装 openWakeWord 插件；点亮 HA 设备页「唤醒词 / Wake word 2」双向实时同步，并全面精简升级后台语音助手页面。",
   "changelog": [
-    "语音守护单例化加固：voice/nx_voice.c 启动新增 /tmp/nx_voice.lock 非阻塞 flock 单例锁，硬防双启抢占 6053 端口与声卡；移除 src/voice.inc 旧重复拉起与退出强杀逻辑，统一交由 voice_keeper.sh 专职常驻，主屏重启不断 HA 语音长连接。",
-    "概览健康体检误报修复：OverviewView.vue 修正按 ha.connection === \"connected\" || ha.connected 判断，后端 api_v1_12_store.inc 同步增补布尔字段 connected 双保险兼容，彻底解决实际已连却误显「未连」的问题。",
-    "后台 openWakeWord 完整使用指南：VoiceView.vue 选择免动手持续待命时新增 4 步《openWakeWord 安装与使用指南》（涵盖 HA OS 加载项 / Docker 镜像部署、Wyoming Protocol 接入、语音管道选择与更换唤醒词、对照 RMS 标尺调门限），并明确提示 HA 设备页「唤醒词」变灰属服务端模式正常表现。"
+    "本机离线唤醒引擎开箱即用：nx_voice 内置精简 TFLite Micro + microfrontend 声学前端与 4 个官方主力离线模型（Okay Nabu、Hey Jarvis、Alexa、Hey Mycroft），平时 0 流量不打扰 HA，唤醒后直进 HA 语音对话与播报，无需在 HA 安装 openWakeWord 或配置 Wyoming。",
+    "点亮 HA 设备页双向双唤醒词：完整实现 ESPHome 语音卫星配置协议（max_active_wake_words=2），支持最多 2 个唤醒词并发监听，在 Home Assistant 设备页的「唤醒词 / Wake word 2」下拉框或 HomeDeck 后台切换均可实时双向同步。",
+    "后台语音助手页面全面精简重构：彻底移除旧版 openWakeWord 服务端配置、门限红线与复杂教程，升级为 4 张内置模型卡片、第二唤醒词选择、3 档灵敏度（保守/标准/更灵敏）、实时拾音条与 3 步极简上手说明。"
   ],
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.7.3/homedeck-1.7.3.tar.gz",
-    "sha256": "b0ab4d551611ba572a5915084713652c0343ee31ebd00791df1318e2e75b5ad5",
-    "size": 7455721
+    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.8.0/homedeck-1.8.0.tar.gz",
+    "sha256": "a09c220f1dbe60c8912a9b86ee2b7b4eb15c1c52553911f90aa178891bb03598",
+    "size": 7763609
   }
 }
