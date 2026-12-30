@@ -1,18 +1,16 @@
 {
-  "version": "1.8.3",
+  "version": "1.8.4",
   "changelog": [
-    "待机时钟页与息屏态语音唤醒原地弹出灵动岛：息屏直接亮至待机时钟、待机页唤醒留在待机时钟上方悬浮显示（与时钟零遮挡），不再突兀跳回首页。",
-    "待机页支持轻点顶部灵动岛直接打断语音播报或关闭定时器响铃且留在待机页，点屏幕空白处照常进入首页。",
-    "灵动岛与定时器胶囊每次展开强制置顶，彻底避免被灯光调光窗或音乐全屏搜索键盘遮挡；语音对话与定时器响铃期间自动锁定防中途休眠息屏。",
-    "保持监控与对讲专页自动暂停让出声卡、OTA 升级与配网引导页屏蔽防误触。"
+    "修复语音助手在未听清或报错后，后台界面永久残留「没有听清，请再说一次」错误提示的 Bug。",
+    "修复真机灵动岛在语音出错时被会话结束事件瞬间冲掉闪退的问题，现在错误提示完整展示 3.5 秒后自动归位并彻底清空。"
   ],
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.8.3/homedeck-1.8.3.tar.gz",
-    "sha256": "20a3cd17952196f3a7191e4250d5005d8708cb25d8ef66d6d65aab67b5b05095",
-    "size": 7778360
+    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.8.4/homedeck-1.8.4.tar.gz",
+    "sha256": "7aa401aea2b7a85fcf5b50c3b55c65349a90c684fac065a459b6dc45d1f2cef6",
+    "size": 7778947
   }
 }
