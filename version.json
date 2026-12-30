@@ -1,18 +1,18 @@
 {
-  "version": "1.7.2",
-  "notes": "HomeDeck v1.7.2：补齐语音助手开机自启守护脚本 voice_keeper.sh（修复升级/重启后未自动常驻）；openWakeWord 免动手持续待命新增 500ms 环形预缓冲防吞唤醒词首字、60 秒防刷屏冷却与实时 RMS 门限标尺；精简语音页灵动岛预览背景为低调骨架并移除全站模型底部多余灯带。",
+  "version": "1.7.3",
+  "notes": "HomeDeck v1.7.3：新增 nx_voice 单例文件锁并移除主屏重复拉起彻底杜绝双启抢声卡；修复概览页「系统健康体检」误报 Home Assistant 未连；语音后台选择 openWakeWord 时提供完整 4 步安装与换唤醒词使用指南。",
   "changelog": [
-    "补齐语音助手开机自启守护（voice_keeper.sh）：接入 nxhome-boot.sh、底座清单与首刷权限表，彻底修复 OTA 升级或冷重启后 nx_voice 未自动常驻的问题。",
-    "openWakeWord 免动手唤醒全链路加固：新增 500ms（25 帧）环形音频预缓冲，本地 VAD 触发瞬间连同完整起音补发 HA openWakeWord 显著提升唤醒率；为 wake-provider-missing 增加 60 秒退避冷却防反复弹错，修复切回按键模式/静音时立即停流及 announce_done 误发。",
-    "语音后台配置完善与真机模型收口：选择持续待命（openWakeWord）时新增实时环境噪音 RMS 电平条 + 触发门限红线标尺与 HA 3 步配置指引；修复 2.5s 轮询弹回未保存静音开关的 Bug；语音页灵动岛预览改用低调首页骨架聚焦主体；全站统一真机模型移除机身底部多余灯带（仅保留屏幕与 4 键间的真实竖向 RGB 导光条）。"
+    "语音守护单例化加固：voice/nx_voice.c 启动新增 /tmp/nx_voice.lock 非阻塞 flock 单例锁，硬防双启抢占 6053 端口与声卡；移除 src/voice.inc 旧重复拉起与退出强杀逻辑，统一交由 voice_keeper.sh 专职常驻，主屏重启不断 HA 语音长连接。",
+    "概览健康体检误报修复：OverviewView.vue 修正按 ha.connection === \"connected\" || ha.connected 判断，后端 api_v1_12_store.inc 同步增补布尔字段 connected 双保险兼容，彻底解决实际已连却误显「未连」的问题。",
+    "后台 openWakeWord 完整使用指南：VoiceView.vue 选择免动手持续待命时新增 4 步《openWakeWord 安装与使用指南》（涵盖 HA OS 加载项 / Docker 镜像部署、Wyoming Protocol 接入、语音管道选择与更换唤醒词、对照 RMS 标尺调门限），并明确提示 HA 设备页「唤醒词」变灰属服务端模式正常表现。"
   ],
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.7.2/homedeck-1.7.2.tar.gz",
-    "sha256": "8798f81c0a970b4f5eccbe4066933c2f99668858144262dd01f27228f91e82ca",
-    "size": 7451529
+    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.7.3/homedeck-1.7.3.tar.gz",
+    "sha256": "b0ab4d551611ba572a5915084713652c0343ee31ebd00791df1318e2e75b5ad5",
+    "size": 7455721
   }
 }
