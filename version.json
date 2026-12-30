@@ -1,16 +1,16 @@
 {
-  "version": "1.8.4",
+  "version": "1.8.5",
   "changelog": [
-    "修复语音助手在未听清或报错后，后台界面永久残留「没有听清，请再说一次」错误提示的 Bug。",
-    "修复真机灵动岛在语音出错时被会话结束事件瞬间冲掉闪退的问题，现在错误提示完整展示 3.5 秒后自动归位并彻底清空。"
+    "修复在后台「语音助手」（/voice）页面刷新浏览器或重启重载后出现 {\"ok\":false,\"err\":\"not found\"} 的问题。",
+    "后台 Web 服务升级通用 SPA 单页路由兜底规则：所有非接口、非静态文件的网页路径刷新均自动回退后台入口，彻底杜绝未来新增页面刷新 404。"
   ],
   "help": {
     "tutorial": "https://github.com/buynow2010/homedeck",
     "faq": "https://github.com/buynow2010/homedeck#常见问题"
   },
   "package": {
-    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.8.4/homedeck-1.8.4.tar.gz",
-    "sha256": "7aa401aea2b7a85fcf5b50c3b55c65349a90c684fac065a459b6dc45d1f2cef6",
-    "size": 7778947
+    "url": "https://github.com/buynow2010/homedeck/releases/download/v1.8.5/homedeck-1.8.5.tar.gz",
+    "sha256": "714ec9ebe5b237a3ad60db300f02189225959f228b048c52fa6c1d39afed7621",
+    "size": 7779357
   }
 }
